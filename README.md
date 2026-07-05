@@ -1,12 +1,31 @@
-# Automate Order Report Generation Using S3 & Lambda
+<div align="center">
 
-## What it does
+# 📦 Automate Order Report Generation Using S3 & Lambda
+
+### Event-driven, city-wise revenue reports generated the moment a CSV lands in S3
+
+<br>
+
+![AWS](https://img.shields.io/badge/AWS-Serverless-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Lambda](https://img.shields.io/badge/AWS_Lambda-Python_3.11-4B8BBE?style=for-the-badge&logo=awslambda&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-Event_Triggers-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-Aggregation-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+</div>
+
+---
+
+## ✨ What it does
 Automatically generates a city-wise revenue summary every time a CSV is uploaded to S3.
 
-## Architecture
+---
+
+## 🧠 Architecture
 - `incoming/` folder → triggers Lambda → generates report → saves to `reports/` folder
 
-## Setup Instructions
+---
+
+## ⚙️ Setup Instructions
 
 ### 1. S3 Setup
 - Create an S3 bucket
@@ -29,10 +48,15 @@ Automatically generates a city-wise revenue summary every time a CSV is uploaded
 - Prefix: `incoming/`
 - Suffix: `.csv`
 
-## Sample Output
+---
+
+## 📊 Sample Output
+
+```
 city,total_revenue
 Mumbai,7742.0
 Bangalore,6553.0
 Delhi,4699.0
 Hyderabad,3724.0
 Chennai,2793.0
+```
